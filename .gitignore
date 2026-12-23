@@ -19,6 +19,9 @@ ENV/
 *.db-journal
 *.db-wal
 *.db-shm
+*.log
+# 样例日志需要随仓库提供（运行期日志在根目录仍被 *.log 忽略）
+!samples/*.log
 
 # IDE / 编辑器
 .vscode/
